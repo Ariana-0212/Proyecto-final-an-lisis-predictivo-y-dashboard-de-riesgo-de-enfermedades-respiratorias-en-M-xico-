@@ -171,12 +171,6 @@ Riesgo = 0 → Riesgo bajo/moderado
 ## 👥 Alumna
 
 PEREZ BLANCARTE ARIADNA
----
-## 🎥 Video Demostrativo
-
-[Enlace al video] — Duración: 5-7 minutos
-
----
 
 ## 📚 Referencias
 
