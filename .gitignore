@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Entornos
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reportes (se generan localmente)
+report/*.pdf
+generate_report.py
+generate_word_report.py
+
+# Screenshots del dashboard
+dashboard_screenshots/
